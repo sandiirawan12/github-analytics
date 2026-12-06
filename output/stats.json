@@ -1,6 +1,6 @@
 {
   "username": "sandiirawan12",
-  "generatedAt": "2026-12-05T19:07:49.022Z",
+  "generatedAt": "2026-12-06T01:31:13.648Z",
   "followers": 2,
   "following": 3,
   "commits": {
@@ -207,16 +207,6 @@
       }
     ],
     "calendar": [
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "color": "#ebedf0"
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "color": "#ebedf0"
-      },
       {
         "date": "2025-12-07",
         "count": 0,
@@ -2034,6 +2024,11 @@
       },
       {
         "date": "2026-12-05",
+        "count": 0,
+        "color": "#ebedf0"
+      },
+      {
+        "date": "2026-12-06",
         "count": 0,
         "color": "#ebedf0"
       }
